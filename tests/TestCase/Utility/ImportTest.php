@@ -299,10 +299,9 @@ class ImportTest extends TestCase
         $doc = $objectsTable->newEntity($data);
         $doc->type = 'events';
         $objectsTable->save($doc);
-        /** @var \BEdita\ImportTools\Utility\Import $actual */
         $actual = $import->saveObject($data);
-        static::assertEquals(0, $actual->saved);
-        static::assertEquals(0, $actual->errors);
+        static::assertEquals(0, $actual->get('saved'));
+        static::assertEquals(0, $actual->get('errors'));
     }
 
     /**

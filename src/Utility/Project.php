@@ -70,16 +70,9 @@ class Project
         /** @var \BEdita\Core\Model\Table\UsersTable $users */
         $users = $this->fetchTable('Users');
         $this->Users = $users;
-
         $this->io = $io;
-
-        /** @var \Cake\Database\Connection|null $defaultConnection */
-        $defaultConnection = ConnectionManager::get('default');
-        $this->defaultConnection = $defaultConnection;
-
-        /** @var \Cake\Database\Connection|null $importConnection */
-        $importConnection = ConnectionManager::get('import');
-        $this->importConnection = $importConnection;
+        $this->defaultConnection = ConnectionManager::get('default'); // @phpstan-ignore-line
+        $this->importConnection = ConnectionManager::get('import'); // @phpstan-ignore-line
     }
 
     /**

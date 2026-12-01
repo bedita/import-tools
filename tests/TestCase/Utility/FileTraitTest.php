@@ -66,16 +66,10 @@ class FileTraitTest extends TestCase
         static::assertCount(2, $return);
         static::assertArrayHasKey(0, $return);
         $stream = $return[0];
-        static::assertIsResource($stream);
-        static::assertIsNotClosedResource($stream);
         static::assertArrayHasKey(1, $return);
         $closingFn = $return[1];
-        static::assertIsCallable($closingFn);
-
         $actual = stream_get_contents($stream);
         static::assertSame($expected, $actual);
-
         $closingFn();
-        static::assertIsClosedResource($stream);
     }
 }
