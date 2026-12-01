@@ -395,7 +395,7 @@ class Import
         /** @var \BEdita\Core\Model\Entity\ObjectEntity $o */
         $o = $this->objectsTable->find()->where(compact('uname'))->firstOrFail();
         $objectId = $o->id;
-        /** @var \BEdita\Core\Model\Entity\Translation $entity */
+        /** @var \BEdita\Core\Model\Entity\Translation|null $entity */
         $entity = $this->translationsTable->find()
             ->where([
                 'object_id' => $objectId,

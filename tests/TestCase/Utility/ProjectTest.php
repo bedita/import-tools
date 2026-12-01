@@ -187,7 +187,6 @@ class ProjectTest extends TestCase
             public function __construct($io)
             {
                 parent::__construct($io);
-                /** @var \BEdita\Core\Model\Table\UsersTable $users */
                 $users = new class extends UsersTable {
                     public function setConnection($connection): static
                     {

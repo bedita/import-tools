@@ -304,12 +304,10 @@ class TranslateObjectsCommandTest extends TestCase
         $command->setIo(new ConsoleIo());
         $actual = $command->translatableFields('locations');
         $this->assertNotEmpty($actual);
-        $this->assertIsArray($actual);
         $this->assertSame(['address', 'body', 'description', 'title'], $actual);
         // use cache
         $actual = $command->translatableFields('locations');
         $this->assertNotEmpty($actual);
-        $this->assertIsArray($actual);
         $this->assertSame(['address', 'body', 'description', 'title'], $actual);
     }
 

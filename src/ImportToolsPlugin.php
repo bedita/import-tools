@@ -19,7 +19,7 @@ use Cake\Core\BasePlugin;
 /**
  * Plugin class for BEdita\ImportTools.
  */
-class Plugin extends BasePlugin
+class ImportToolsPlugin extends BasePlugin
 {
     /**
      * Load routes or not
